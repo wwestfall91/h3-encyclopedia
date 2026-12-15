@@ -8,6 +8,7 @@ import HomepagePersonCard from "./HomepagePersonCard";
 import { Episode } from "../../models/Episode";
 import { PlaylistItem } from "../../Helpers/Oliver3Helpers";
 import { EpisodeType } from "../../models/enums/EpisodeType";
+import ShutdownModal from "../../components/Modals/ShutdownModal/ShutdownModal";
 
 const AFTER_DARK_TITLE_PATTERN = /\bAfter\s+Dark\s*#\s*(\d+)\b/i;
 const H3_SHOW_TITLE_PATTERN = /\bH3\s+Show\s*#\s*\d+\b/i;
@@ -27,6 +28,7 @@ function Homepage() {
   // static offset currently unused as a stateful setter; keep as const to avoid unused state warning
   const episodeOffset = 0;
   const [isMobile, setIsMobile] = useState(false);
+  const [showShutdownModal, setShowShutdownModal] = useState(true);
   const [currentEpisode, setCurrentEpisode] = useState<Episode>();
   const supportCountLabel = supportCount !== null
     ? `${supportCount.toLocaleString()} ${supportCount === 1 ? "Hila Kleiner" : "Hila Kleiners"}`
@@ -897,6 +899,7 @@ function Homepage() {
 
   return (
     <>
+      {showShutdownModal && <ShutdownModal onClose={() => setShowShutdownModal(false)} />}
       <div
         id="Homepage"
         className={
