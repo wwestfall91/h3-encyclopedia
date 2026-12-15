@@ -68,12 +68,12 @@ function ShutdownModal({ onClose }: Props) {
             person you pretended to be). Go offline. Get some help. Focus on yourself. 
           </p>
           <p>
-            Even if you do retain an audience this time around, you'll just end up in the same place -
-            Miserable, and still confused as to why.
+            Else, I fear you're going to end up in the same place once again -
+            Miserable. And still confused as to why.
           </p>
           <hr/>
           <p className="shutdown-modal-signature">
-            Sincerely,
+            With Peace and Love,
             <br />
             WaddlesJr
           </p>
