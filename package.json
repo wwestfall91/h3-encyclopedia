@@ -20,6 +20,7 @@
     "@supabase/supabase-js": "^2.42.7",
     "bootstrap": "^5.3.1",
     "class-transformer": "^0.5.1",
+    "fflate": "^0.8.4",
     "flexbox": "^0.0.3",
     "list-react-files": "^0.2.0",
     "react": "^18.2.0",

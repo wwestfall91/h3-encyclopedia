@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import DownloadSoundbitesButton from "../../DownloadSoundbitesButton";
 import "./ShutdownModal.scss";
 
 type Props = {
@@ -6,6 +7,7 @@ type Props = {
 };
 
 function ShutdownModal({ onClose }: Props) {
+
   useEffect(() => {
     document.body.style.overflow = "hidden";
     const onKeyDown = (e: KeyboardEvent) => {
@@ -78,9 +80,12 @@ function ShutdownModal({ onClose }: Props) {
             WaddlesJr
           </p>
         </div>
-        <button className="shutdown-modal-close" onClick={onClose}>
-          Close
-        </button>
+        <div className="shutdown-modal-actions">
+          <DownloadSoundbitesButton className="shutdown-modal-download" />
+          <button className="shutdown-modal-close" onClick={onClose}>
+            Close
+          </button>
+        </div>
       </div>
     </div>
   );

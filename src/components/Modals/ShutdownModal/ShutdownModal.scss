@@ -66,8 +66,15 @@
     font-style: italic;
   }
 
+  .shutdown-modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .shutdown-modal-download,
   .shutdown-modal-close {
-    align-self: center;
     padding: 0.5rem 2rem;
     background-color: transparent;
     border: 1px solid rgba(255, 255, 255, 0.35);
@@ -78,8 +85,13 @@
     cursor: pointer;
     transition: background-color 0.2s ease;
 
-    &:hover {
+    &:hover:not(:disabled) {
       background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: progress;
     }
   }
 }

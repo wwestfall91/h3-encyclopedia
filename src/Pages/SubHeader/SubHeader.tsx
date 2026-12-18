@@ -1,3 +1,4 @@
+import { ReactNode } from "react";
 import { sortByType } from "../SoundBitesPage/SoundBitesPage";
 import "./SubHeader.scss";
 
@@ -6,6 +7,7 @@ type Props = {
   setShowSubmitModel: (show: boolean) => void;
   setSortBy: (value: sortByType) => void;
   requestString: string;
+  rightExtra?: ReactNode;
 };
 
 function SubHeader(props: Props) {
@@ -41,6 +43,7 @@ function SubHeader(props: Props) {
         </div>
       </div>
       <div className="subheader-right">
+        {props.rightExtra}
         <button
           className="submit-button"
           onClick={() => props.setShowSubmitModel(true)}
