@@ -1,0 +1,1 @@
+html,body,#root,#App{width:100%;min-height:100%;margin:0}body{overflow:hidden;background:#fff}#App{height:100vh}#App img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
